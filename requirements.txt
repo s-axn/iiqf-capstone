@@ -1,0 +1,16 @@
+arch==9.0.0
+ipykernel==7.4.0
+lightgbm==4.7.0
+matplotlib==3.11.2
+nbconvert==7.17.2
+nbformat==5.11.1
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.18.1
+seaborn==0.13.2
+shap==0.54.1
+statsmodels==0.15.0
+torch==2.15.0+cpu
+xgboost==3.4.1
+yfinance==1.8.0
